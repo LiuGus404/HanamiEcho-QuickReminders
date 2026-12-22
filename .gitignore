@@ -1,0 +1,13 @@
+*.app/
+*.zip
+*.mp4
+*.wav
+preview_*.html
+demo_stage.html
+reels_stage.html
+render_demo.mjs
+render_reels.mjs
+make_sfx.py
+.icon_tmp/
+AppIcon.iconset/
+.DS_Store

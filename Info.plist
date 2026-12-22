@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>zh_HK</string>
+    <key>CFBundleExecutable</key>
+    <string>QuickReminders</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.kikiusausa.QuickReminders</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>QuickReminders</string>
+    <key>CFBundleDisplayName</key>
+    <string>QuickReminders</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>NSHumanReadableCopyright</key>
+    <string>© 2026 HanamiEcho</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSRemindersFullAccessUsageDescription</key>
+    <string>QuickReminders 需要讀取及新增你的 Apple 提醒事項，以便在 Menu Bar 及置頂小視窗即時同步你的待辦清單。</string>
+    <key>NSRemindersUsageDescription</key>
+    <string>QuickReminders 需要存取你的 Apple 提醒事項以同步待辦清單。</string>
+</dict>
+</plist>
